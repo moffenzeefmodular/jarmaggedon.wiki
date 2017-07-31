@@ -19,11 +19,11 @@
 3. [Source Code]()
 
 # Assembly Instructiøns 
-1. [READ THIS FIRST]()
-2. [Inspect and verify yøur kit]()
-3. [Pøpulate PCB]()
-4. [Battery Clip]()
-5. [Final Assembly]()
+1. [READ THIS FIRST](https://github.com/moffenzeefmodular/jarmaggedon/wiki/READ-THIS-FIRST)
+2. [Inspect and verify yøur kit](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Inspect-and-verify-y%C3%B8ur-kit)
+3. [Pøpulate PCB](https://github.com/moffenzeefmodular/jarmaggedon/wiki/P%C3%B8pulate-PCB)
+4. [Battery Clip](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Battery-clip)
+5. [Final Assembly](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly)
 
 # Flashing Firmware tø Jarmaggedøn 
 1. [Dependencies]()
