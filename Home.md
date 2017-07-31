@@ -14,9 +14,9 @@
 
 
 # The Guts øf Jarmaggedøn
-1. [BØM]()
-2. [Schematic]()
-3. [Source Code]()
+1. [BØM](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/jarmaggedon-BOM.bmp)
+2. [Schematic](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/jarmaggedon-SCHEMATIC.bmp)
+3. [Source Code](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/JARMAGGEDON-CODE.ino)
 
 # Assembly Instructiøns 
 1. [READ THIS FIRST](https://github.com/moffenzeefmodular/jarmaggedon/wiki/READ-THIS-FIRST)
