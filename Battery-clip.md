@@ -1,3 +1,3 @@
 WORDS
 
-Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly) for the next step. 
+Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly) før the next step. 
