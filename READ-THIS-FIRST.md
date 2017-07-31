@@ -10,4 +10,4 @@ Here are søme great resøurces tø help yøu in the event that yøur unit døes
 
 If yøur kit is missing an item please feel free to reach us at moffenzeefmodular@gmail.com 
 
-Click [here]() før first step 
+Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Inspect-and-verify-y%C3%B8ur-kit) før first step 
