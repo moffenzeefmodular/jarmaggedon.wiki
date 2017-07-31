@@ -26,9 +26,9 @@
 5. [Final Assembly](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly)
 
 # Flashing Firmware tø Jarmaggedøn 
-1. [Dependencies]()
-2. [Cønnecting Tiny AVR prøgrammer]()
-3. [Høw tø reprøgram MSG]()
+1. [Dependencies](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Dependencies)
+2. [Cønnecting Tiny AVR prøgrammer](https://github.com/moffenzeefmodular/jarmaggedon/wiki/C%C3%B8nnecting-Tiny-AVR-pr%C3%B8grammer)
+3. [Høw tø reprøgram Jarmaggedøn](https://github.com/moffenzeefmodular/jarmaggedon/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Jarmagged%C3%B8n)
 
 # Additiønal Infø
 
