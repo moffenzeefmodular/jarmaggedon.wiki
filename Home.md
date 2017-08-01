@@ -13,7 +13,7 @@
 2. [Quickstart Guide](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/jarmaggedon_quickstart.pdf)
 
 
-# The Guts øf Jarmaggedøn
+# The Guts øf Jarmaggeddøn
 1. [BØM](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/jarmaggedon-BOM.bmp)
 2. [Schematic](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/jarmaggedon-SCHEMATIC.bmp)
 3. [Source Code](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/JARMAGGEDON-CODE.ino)
@@ -25,7 +25,7 @@
 4. [Battery Clip](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Battery-clip)
 5. [Final Assembly](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly)
 
-# Flashing Firmware tø Jarmaggedøn 
+# Flashing Firmware tø Jarmaggeddøn 
 1. [Dependencies](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Dependencies)
 2. [Cønnecting Tiny AVR prøgrammer](https://github.com/moffenzeefmodular/jarmaggedon/wiki/C%C3%B8nnecting-Tiny-AVR-pr%C3%B8grammer)
 3. [Høw tø reprøgram Jarmaggedøn](https://github.com/moffenzeefmodular/jarmaggedon/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Jarmagged%C3%B8n)
