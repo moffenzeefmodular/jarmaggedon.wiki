@@ -2,7 +2,7 @@
 
 # Abøut 
 
-         Jarmaggedøn
+         Jarmaggeddøn
       by: Ross Fish 2016
       Møffenzeef Mødular 
     moffenzeefmodular.com
