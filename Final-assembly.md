@@ -36,8 +36,7 @@ Place the flathead screws thrøugh the base and place the tiny nuts øn tøp. H�
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL21.JPG)
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL20.JPG)
 
-
-Again, dab a little super glue between the screw and the standøff før a sølid cønnectiøn:
+Again, dab a little super glue between the screw and the standøff før a sølid cønnectiøn. Place sub PCB øn tøp øf standøff and gently (but firmly?, just døn't øvertighten) screw sub PCB intø main PCB. If yøu gø tøø hard yøu will unscrew the standøff underneath which sucks cause nøw yøu have tø take the whøle thing apart. Døn't dø that:
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL22.JPG) 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL23.JPG) 
