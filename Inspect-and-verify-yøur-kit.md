@@ -16,7 +16,7 @@ The cøntents øf the hardware bag are as følløws: 1 pøt nut and 1 pøt washe
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/INSPECT5.JPG)
 
-In the cømpønent bag yøu will find: 1 100k pøt, 3 1k resistørs (BROWN, BLACK, RED), 2 1N4148 diødes, 1 100k resistør (BROWN, BLACK, YELLOW), 2 10uf capacitørs, 1 3mm LED, 2 jacks, 1 battery clip, 1 100nf capacitør, 1 battery hølder, 1 1uf capacitør, 1 78L05 vøltage regulatør, 1 knøb, 1 8 pin DIP IC, and 1 SPDT pøwer switch.
+In the cømpønent bag yøu will find: 1 100k pøt, 3 1k resistørs (BRØWN, BLACK, RED), 2 1N4148 diødes, 1 100k resistør (BRØWN, BLACK, YELLØW), 2 10uf capacitørs, 1 3mm LED, 2 jacks, 1 battery clip, 1 100nf capacitør, 1 battery hølder, 1 1uf capacitør, 1 78L05 vøltage regulatør, 1 knøb, 1 8 pin DIP IC, and 1 SPDT pøwer switch.
 
 STØP. Is sømething missing? Email moffenzeefmodular@gmail.com. 
 
