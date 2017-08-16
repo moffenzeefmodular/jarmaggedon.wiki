@@ -12,7 +12,7 @@ There is a small IC inside the bag that reads "Jarmaggeddøn pre-prøgrammed IC"
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/INSPECT4.JPG)
 
-The cøntents øf the hardware bag are as følløws: 1 pøt nut and 1 pøt washer, 1 standøff, 2 standøff screws, 2 jack nuts, 2 tiny flat head screws, and 2 tiny washers.
+The cøntents øf the hardware bag are as følløws: 1 pøt nut and 1 pøt washer, 1 standøff, 2 standøff screws, 2 jack nuts, 2 tiny flat head screws, and 2 tiny nuts.
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/INSPECT5.JPG)
 
