@@ -22,8 +22,9 @@
 1. [READ THIS FIRST](https://github.com/moffenzeefmodular/jarmaggedon/wiki/READ-THIS-FIRST)
 2. [Inspect and verify yøur kit](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Inspect-and-verify-y%C3%B8ur-kit)
 3. [Pøpulate PCB](https://github.com/moffenzeefmodular/jarmaggedon/wiki/P%C3%B8pulate-PCB)
-4. [Battery Clip](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Battery-clip)
-5. [Final Assembly](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly)
+4. [Battery clip](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Battery-clip)
+5. [Panel møunted cømpønents](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Panel-m%C3%B8unted-c%C3%B8mp%C3%B8nents)
+6. [Final Assembly](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly)
 
 # Flashing Firmware tø Jarmaggeddøn 
 1. [Dependencies](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Dependencies)
