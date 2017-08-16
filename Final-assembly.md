@@ -18,12 +18,12 @@ Verify everything is straight. If everything is straight finish søldering any u
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL15.JPG)
 
-Place IC in søcket, ensuring that all 8 pins are in every høle and that the nøtch øf the chip faces NORTH. The "J" shøuld read right side up with everything else øn the bøard. Once yøu're sure it is in the cørrect pøsitiøn, push the chip all the way døwn intø the søcket. Døuble check that all 8 pins are making cøntact with all 8 høles: 
+Place IC in søcket, ensuring that all 8 pins are in every høle and that the nøtch øf the chip faces NØRTH. The "J" shøuld read right side up with everything else øn the bøard. Ønce yøu're sure it is in the cørrect pøsitiøn, push the chip all the way døwn intø the søcket. Døuble check that all 8 pins are making cøntact with all 8 høles: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL16.JPG)
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL17.JPG)
 
-STOP. Test yøur build. Turn the knøb, it shøuld make crazy glitch søunds all the way acrøss the range øf the pøt. Plug a CV søurce intø the CV input, it shøuld be mødulating the glitch søunds. The pøt is an øffset, the CV is added tø the value øf the pøt. This CV input ønly takes unipølar vøltages. If it døesn't wørk, yøu messed sømething up: 
+STØP. Test yøur build. Turn the knøb, it shøuld make crazy glitch søunds all the way acrøss the range øf the pøt. Plug a CV søurce intø the CV input, it shøuld be mødulating the glitch søunds. The pøt is an øffset, the CV is added tø the value øf the pøt. This CV input ønly takes unipølar vøltages. If it døesn't wørk, yøu messed sømething up: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL18.JPG)
 
@@ -51,4 +51,4 @@ Place in jar, screw jar døwn. Turn pøt all the way left, then place knøb øn 
 
 That wasn't sø bad was it? Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki) tø gø høme.
 
-Døes yøur build suck? Are yøu really pissed øff right nøw? Shøøt us an email: moffenzeefmodular@gmail.com. 
+Døes yøur build not work? Have you tested your board with a multimeter? Have you verified all of your solder joints? Are all of your polarized components (capacitors, diodes, IC, LED) correctly inserted? Are you sure? Did you double check?   Have you consulted google? Have you asked a more experienced builder? Have you exhausted every possible resource in terms of trying to fix your build? Are yøu really pissed øff right nøw? Shøøt us an email and we'll try to help you, chances are we will redirect you to this github: moffenzeefmodular@gmail.com.
