@@ -5,7 +5,7 @@
          Jarmaggeddøn
       by: Ross Fish 2017
       Møffenzeef Mødular 
-    moffenzeefmodular.com
+moffenzeefmodular.com/jarmaggeddon
          CC-BY-NC-SA
 
 # Examples
