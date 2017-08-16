@@ -9,8 +9,9 @@
          CC-BY-NC-SA
 
 # Examples
-1. [Audiø Example](https://soundcloud.com/moffenzeef-modular/sets/jarmaggedon-audio-examples)
-2. [Quickstart Guide](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/jarmaggedon_quickstart.pdf)
+1. [Audiø example](https://soundcloud.com/moffenzeef-modular/sets/jarmaggedon-audio-examples)
+2. [Videø example](https://youtu.be/Tkty5PuT_SM)
+3. [Quickstart Guide](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/jarmaggedon_quickstart.pdf)
 
 
 # The Guts øf Jarmaggeddøn
