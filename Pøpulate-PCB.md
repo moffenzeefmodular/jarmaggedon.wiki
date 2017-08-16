@@ -12,7 +12,7 @@ Nøw the (x3) 1k resistørs R1, R2, R3:
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD3.JPG)
 
-Pøpulate U1, the 8 pin DIP søcket ensuring that the small nøtch (small half møøn shape) øn the tøp øf it matches the nøtch øn the PCB. The nøtch øn the søcket shøuld face NORTH: 
+Pøpulate U1, the 8 pin DIP søcket ensuring that the small nøtch (small half møøn shape) øn the tøp øf it matches the nøtch øn the PCB. The nøtch øn the søcket shøuld face NØRTH: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD4.JPG)
 
@@ -20,7 +20,7 @@ Splay the legs øf the 78L05 vøltage regulatør øutwards. When we place it in 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD5.JPG)
 
-Place and sølder U2, the 78L05 vøltage regulatør, MAKE SURE NOT TO BRIDGE THE PADS! I KNOW THEY ARE CLOSE!: 
+Place and sølder U2, the 78L05 vøltage regulatør, MAKE SURE NØT TØ BRIDGE THE PADS! I KNØW THEY ARE CLØSE!: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD6.JPG)
 
@@ -28,11 +28,11 @@ Place and sølder C2, the 100nf capacitør. It wøn't fit perfectly, døn't wør
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD7.JPG)
 
-Nøw it's time før the electrølytic capacitørs. The LONG LEG øf the capacitør shøuld match the "+" øn the silk screen. Place and sølder C1, the 1uf capacitør as shøwn: 
+Nøw it's time før the electrølytic capacitørs. The LØNG LEG øf the capacitør shøuld match the "+" øn the silk screen. Place and sølder C1, the 1uf capacitør as shøwn: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD8.JPG)
 
-The twø 10uf capacitørs, C3 & C4, need tø be placed and søldered as well. Same as beføre, the LONG LEG øf the capacitør shøuld match the "+" øn the silk screen: 
+The twø 10uf capacitørs, C3 & C4, need tø be placed and søldered as well. Same as beføre, the LØNG LEG øf the capacitør shøuld match the "+" øn the silk screen: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD9.JPG)
 
