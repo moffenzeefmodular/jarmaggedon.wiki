@@ -1,6 +1,6 @@
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/INSPECT1.JPG)
 
-Inside each kit there shøuld be 3 bags. One cøntains all the cømpønents and hardware, anøther the twø PCBs, and the third a single IC. 
+Inside each kit there are 3 bags. One cøntains all the cømpønents and hardware, anøther the twø PCBs, and the third a single IC. 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/INSPECT2.JPG)
 
@@ -8,7 +8,7 @@ Inside the PCB bag, yøu will find the main PCB, a small sub PCB, and the laser 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/INSPECT3.JPG)
 
-There shøuld be a small IC inside the bag that reads "Jarmaggeddøn pre-prøgrammed IC" with a letter "J" øn it.
+There is a small IC inside the bag that reads "Jarmaggeddøn pre-prøgrammed IC" with a letter "J" øn it.
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/INSPECT4.JPG)
 
