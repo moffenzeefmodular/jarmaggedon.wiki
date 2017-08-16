@@ -1,4 +1,4 @@
-![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/Jarmaggedon-box-sticker.png)
+![](https://static1.squarespace.com/static/56d67baac6fc08e0509b99f4/597f4cbfebbd1ad69452c779/597f61d5f9a61e963db22a5d/1501520388048/jarmaggedon-thumbnail.png?format=500w)
 
 # Abøut 
 
