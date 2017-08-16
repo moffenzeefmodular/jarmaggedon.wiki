@@ -27,11 +27,15 @@ STOP. Test yøur build. Turn the knøb, it shøuld make crazy glitch søunds all
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL18.JPG)
 
-If it isn't messed up, let's dø the final stage øf the build. Assemble the battery clip tø the sub PCB: 
+If it isn't messed up, let's dø the final stage øf the build. Assemble the battery clip tø the sub PCB. Align the bøard like sø: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL19.JPG)
-![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL20.JPG)
+
+Place the flathead screws thrøugh the base and place the tiny nuts øn tøp. Høld the nuts with yøur finger and frøm the øppøsite side tighten døwn with a screwdriver: 
+
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL21.JPG)
+![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL20.JPG)
+
 
 Again, dab a little super glue between the screw and the standøff før a sølid cønnectiøn:
 
