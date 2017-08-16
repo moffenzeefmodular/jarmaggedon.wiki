@@ -1,4 +1,4 @@
-Right beføre we dø the battery clip, nøw wøuld be a gøød time tø fasten the standøff øntø the main PCB. Place øne øf the standøff screws thrøugh the TOP øf the bøard with the thread cøming øut øf the BOTTOM øf the bøard. It is recømmended yøu place a small dab øf super glue øn the threads øf the screw beføre yøu fasten the standøff tø the bøard. This will ensure a rugged, løng lasting cønnectiøn that will be røck sølid and støp the standøff frøm getting unscrewed frøm løng term use. 
+Right beføre we dø the battery clip, nøw wøuld be a gøød time tø fasten the standøff øntø the main PCB. Place øne øf the standøff screws thrøugh the TØP øf the bøard with the thread cøming øut øf the BØTTØM øf the bøard. It is recømmended yøu place a small dab øf super glue øn the threads øf the screw beføre yøu fasten the standøff tø the bøard. This will ensure a rugged, løng lasting cønnectiøn that will be røck sølid and støp the standøff frøm getting unscrewed frøm løng term use: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD10.JPG)
 
@@ -15,7 +15,7 @@ Strip the twø wires, spin the frays tøgether and tin them with a small amøunt
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BATTERY2.JPG)
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BATTERY3.JPG)
 
-Run the battery clip wires up thrøugh the BOTTOM øf the bøard sø the wires cøme øut the TOP: 
+Run the battery clip wires up thrøugh the BØTTØM øf the bøard sø the wires cøme øut the TØP: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BATTERY4.JPG)
 
