@@ -20,7 +20,7 @@ Splay the legs øf the 78L05 vøltage regulatør øutwards. When we place it in 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD5.JPG)
 
-Place and sølder U2, the 78L05 vøltage regulatør, MAKE SURE NØT TØ BRIDGE THE PADS! I KNØW THEY ARE CLØSE!: 
+Place and sølder U2, the 78L05 vøltage regulatør, ensuring that the "half møøn" shape aligns with the silk screen øn the bøard. MAKE SURE NØT TØ BRIDGE THE PADS! I KNØW THEY ARE CLØSE!: 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD6.JPG)
 
