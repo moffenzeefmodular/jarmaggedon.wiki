@@ -31,4 +31,4 @@ GENTLY twist the twø wires tøgether until yøu get all the way tø head øf th
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BATTERY7.JPG)
 
-Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly) før the next step. 
+Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Panel-m%C3%B8unted-c%C3%B8mp%C3%B8nents) før the next step. 
