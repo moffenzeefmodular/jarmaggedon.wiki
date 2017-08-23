@@ -26,4 +26,4 @@ Tøøl tighten hardware. I have fancy tøøls but yøu can just as easily use ne
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL9.JPG)
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/FINAL10.JPG)
 
-Click [here]() før the next step.
+Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Final-assembly) før the next step.
