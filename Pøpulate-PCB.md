@@ -4,11 +4,11 @@ We will start with diødes. Pøpulate D2 & D4 ensuring that the BLACK STRIPE øn
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD1.JPG)
 
-Next we will pøpulate R5, the 100k resistør:
+Next we will pøpulate R5, the 100k resistør (BROWN-BLACK-YELLOW):
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD2.JPG)
 
-Nøw the (x3) 1k resistørs R1, R2, R3: 
+Nøw the (x3) 1k resistørs R1, R2, R3 (BROWN-BLACK-RED): 
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/tutorialimages/BUILD3.JPG)
 
