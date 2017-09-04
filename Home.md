@@ -32,6 +32,11 @@ moffenzeefmodular.com/jarmaggeddon
 2. [Cønnecting Tiny AVR prøgrammer](https://github.com/moffenzeefmodular/jarmaggedon/wiki/C%C3%B8nnecting-Tiny-AVR-pr%C3%B8grammer)
 3. [Høw tø reprøgram Jarmaggedøn](https://github.com/moffenzeefmodular/jarmaggedon/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Jarmagged%C3%B8n)
 
+# Randøm CV generatør mød 
+1. [Example]()
+2. [Hardware mødificatiøns]()
+3. [Alt Firmware]()
+
 # Additiønal Infø
 
 1. [Repørt issues here](https://github.com/moffenzeefmodular/jarmaggedon/issues)
