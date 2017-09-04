@@ -34,8 +34,8 @@ moffenzeefmodular.com/jarmaggeddon
 
 # Randøm CV generatør mød 
 1. [Example]()
-2. [Hardware mødificatiøns]()
-3. [Alt Firmware]()
+2. [Hardware mødificatiøns](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Hardware-M%C3%B8dificati%C3%B8ns)
+3. [Alt Firmware](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Alternate-Firmware)
 
 # Additiønal Infø
 
