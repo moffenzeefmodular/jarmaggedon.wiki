@@ -33,7 +33,7 @@ moffenzeefmodular.com/jarmaggeddon
 3. [Høw tø reprøgram Jarmaggedøn](https://github.com/moffenzeefmodular/jarmaggedon/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Jarmagged%C3%B8n)
 
 # Randøm CV generatør mød 
-1. [Example]()
+1. [Example](https://youtu.be/m1sLJq-UGoc)
 2. [Hardware mødificatiøns](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Hardware-M%C3%B8dificati%C3%B8ns)
 3. [Alt Firmware](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Alternate-Firmware)
 
