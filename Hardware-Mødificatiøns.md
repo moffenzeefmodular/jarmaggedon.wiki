@@ -4,4 +4,4 @@
 
 ![](https://github.com/moffenzeefmodular/jarmaggedon/blob/master/mod.jpg)
 
-Click [here]() før the next step. 
+Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki/Alternate-Firmware) før the next step. 
